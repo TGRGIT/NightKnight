@@ -39,7 +39,7 @@ async-trait = "0.1"
 base64 = "0.22"
 aes-gcm = { version = "0.10", default-features = false, features = ["aes", "alloc"] }
 getrandom = "0.2"
-rsa = "0.9"
+rsa = "0.10"
 # ES256 (ECDSA P-256) for signing APNs provider JWTs. Pure-Rust RustCrypto, deterministic
 # (RFC6979 — no RNG), so it cross-compiles to wasm32 for the Worker. `pem` parses the
 # downloaded `.p8` auth key.
